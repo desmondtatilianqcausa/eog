@@ -2,7 +2,8 @@
 
 Working prototype for **EOG-RFQ-26-03: Website Domain Acquisition, Static Website Development, and Complementary Graphic Materials** submitted by Quest Corporation of America.
 
-**Live demo:** [https://eog.qcaclients.com](https://eog.qcaclients.com)
+**Live demo:** [https://eog.qcaclients.com](https://eog.qcaclients.com)  
+**Repository:** [https://github.com/desmondtatilianqcausa/eog](https://github.com/desmondtatilianqcausa/eog)
 
 ---
 
