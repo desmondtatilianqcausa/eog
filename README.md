@@ -72,7 +72,7 @@ npx serve out/
 ### Azure Static Web Apps Deployment
 
 1. **Create Azure Static Web App** resource in Azure Portal
-2. **Connect GitHub repository** (`launchthatbrand/eog`) during setup
+2. **Connect GitHub repository** (`desmondtatilianqcausa/eog`) during setup
 3. Azure auto-generates a GitHub Actions workflow file
 4. Configure build settings:
    - **App location:** `/`
