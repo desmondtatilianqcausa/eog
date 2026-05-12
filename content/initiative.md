@@ -1,6 +1,7 @@
 ---
 title: "Initiative Details"
 description: "Key programs, metrics, and milestones of the Florida Forward Initiative."
+headerImage: "/images/news/priority-projects.png"
 lastUpdated: "2026-05-12"
 ---
 

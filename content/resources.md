@@ -1,6 +1,7 @@
 ---
 title: "Resources"
 description: "Reports, documents, and reference materials related to the Florida Forward Initiative."
+headerImage: "/images/news/resilience-index.png"
 lastUpdated: "2026-05-12"
 ---
 

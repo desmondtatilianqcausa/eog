@@ -44,7 +44,7 @@ export const Hero = ({
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href={ctaHref}
-            className="inline-flex items-center gap-2 rounded bg-accent px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:bg-accent-light hover:shadow-xl"
+            className="inline-flex items-center gap-2 rounded bg-white px-7 py-3.5 text-sm font-semibold text-primary shadow-lg transition-all hover:bg-white/90 hover:shadow-xl"
           >
             {ctaLabel}
             <svg

@@ -1,5 +1,6 @@
 import { type Metadata } from "next";
 import { PageHeader } from "~/components/PageHeader";
+import { getPageContent } from "~/lib/content";
 import { siteConfig } from "~/lib/metadata";
 
 export const metadata: Metadata = {
@@ -41,13 +42,16 @@ const contactMethods = [
   },
 ];
 
-export default function ContactPage() {
+export default async function ContactPage() {
+  const { frontmatter } = await getPageContent("contact");
+
   return (
     <>
       <PageHeader
-        title="Contact Us"
-        description="Get in touch with the Florida Forward Initiative team."
+        title={frontmatter.title}
+        description={frontmatter.description}
         breadcrumbs={[{ label: "Contact" }]}
+        headerImage={frontmatter.headerImage}
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12">

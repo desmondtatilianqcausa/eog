@@ -15,6 +15,7 @@ export default async function AboutPage() {
         title={frontmatter.title}
         description={frontmatter.description}
         breadcrumbs={[{ label: "About" }]}
+        headerImage={frontmatter.headerImage}
       />
       <div className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-12 lg:grid-cols-3">

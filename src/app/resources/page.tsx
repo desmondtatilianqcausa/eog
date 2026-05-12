@@ -1,6 +1,7 @@
 import { type Metadata } from "next";
 import { PageHeader } from "~/components/PageHeader";
 import { ResourceList } from "~/components/ResourceList";
+import { getPageContent } from "~/lib/content";
 
 export const metadata: Metadata = {
   title: "Resources",
@@ -70,13 +71,16 @@ const externalLinks = [
   },
 ];
 
-export default function ResourcesPage() {
+export default async function ResourcesPage() {
+  const { frontmatter } = await getPageContent("resources");
+
   return (
     <>
       <PageHeader
-        title="Resources"
-        description="Reports, documents, and reference materials related to the Florida Forward Initiative."
+        title={frontmatter.title}
+        description={frontmatter.description}
         breadcrumbs={[{ label: "Resources" }]}
+        headerImage={frontmatter.headerImage}
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12">

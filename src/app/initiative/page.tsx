@@ -31,6 +31,7 @@ export default async function InitiativePage() {
         title={frontmatter.title}
         description={frontmatter.description}
         breadcrumbs={[{ label: "Initiative" }]}
+        headerImage={frontmatter.headerImage}
       />
 
       {/* Stats */}

@@ -1,6 +1,7 @@
 ---
 title: "About the Initiative"
 description: "Learn about the Florida Forward Initiative's mission, leadership, and strategic goals."
+headerImage: "/images/news/initiative-launched.png"
 lastUpdated: "2026-05-12"
 ---
 
