@@ -15,12 +15,22 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  icons: [{ rel: "icon", url: "/favicon.ico" }],
+  icons: [
+    { rel: "icon", url: "/images/Seal_of_Florida.png", type: "image/png" },
+    { rel: "apple-touch-icon", url: "/images/Seal_of_Florida.png" },
+  ],
   openGraph: {
     type: "website",
     title: siteConfig.name,
     description: siteConfig.description,
     siteName: siteConfig.name,
+    images: [{ url: "/images/Seal_of_Florida.png", width: 512, height: 512, alt: "State of Florida Seal" }],
+  },
+  twitter: {
+    card: "summary",
+    title: siteConfig.name,
+    description: siteConfig.description,
+    images: ["/images/Seal_of_Florida.png"],
   },
 };
 

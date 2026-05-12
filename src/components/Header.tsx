@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -20,7 +21,14 @@ export const Header = () => {
       <div className="bg-primary text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5">
           <div className="flex items-center gap-3">
-            <FloridaSeal size={28} />
+            <Image
+              src="/images/Seal_of_Florida.png"
+              alt=""
+              width={32}
+              height={32}
+              className="h-8 w-8"
+              aria-hidden="true"
+            />
             <div className="flex flex-col">
               <span className="text-[11px] font-semibold uppercase tracking-widest text-white/70">
                 State of Florida
@@ -140,48 +148,3 @@ export const Header = () => {
   );
 };
 
-const FloridaSeal = ({ size = 36 }: { size?: number }) => (
-  <svg
-    width={size}
-    height={size}
-    viewBox="0 0 36 36"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    aria-hidden="true"
-  >
-    <circle cx="18" cy="18" r="17" stroke="currentColor" strokeWidth="2" opacity="0.6" />
-    <circle cx="18" cy="18" r="13" stroke="#BF8B2E" strokeWidth="1.5" />
-    <text
-      x="18"
-      y="15"
-      textAnchor="middle"
-      fill="currentColor"
-      fontSize="5"
-      fontWeight="bold"
-      fontFamily="system-ui"
-    >
-      STATE
-    </text>
-    <text
-      x="18"
-      y="21"
-      textAnchor="middle"
-      fill="currentColor"
-      fontSize="4"
-      fontFamily="system-ui"
-    >
-      OF
-    </text>
-    <text
-      x="18"
-      y="27"
-      textAnchor="middle"
-      fill="currentColor"
-      fontSize="5"
-      fontWeight="bold"
-      fontFamily="system-ui"
-    >
-      FLORIDA
-    </text>
-  </svg>
-);
